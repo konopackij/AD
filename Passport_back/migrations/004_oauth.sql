@@ -1,0 +1,5 @@
+CREATE TABLE oauth_pending(request_ref text PRIMARY KEY,account_id text NOT NULL REFERENCES accounts(id),client_id text NOT NULL,redirect_uri text NOT NULL,state text NOT NULL,nonce text NOT NULL,code_challenge text NOT NULL,scope text NOT NULL,created_at timestamptz NOT NULL DEFAULT now(),expires_at timestamptz NOT NULL);
+CREATE TABLE oauth_codes(code_hash text PRIMARY KEY,account_id text NOT NULL REFERENCES accounts(id),client_id text NOT NULL,redirect_uri text NOT NULL,nonce text NOT NULL,code_challenge text NOT NULL,scope text NOT NULL,created_at timestamptz NOT NULL DEFAULT now(),expires_at timestamptz NOT NULL,consumed_at timestamptz);
+CREATE TABLE oauth_consents(account_id text NOT NULL REFERENCES accounts(id),client_id text NOT NULL,scope text NOT NULL,revoked_at timestamptz,updated_at timestamptz NOT NULL DEFAULT now(),PRIMARY KEY(account_id,client_id));
+GRANT SELECT,INSERT,UPDATE,DELETE ON oauth_pending,oauth_codes,oauth_consents TO zenit_id_identity;
+REVOKE ALL ON oauth_pending,oauth_codes,oauth_consents FROM zenit_id_directory_ro;

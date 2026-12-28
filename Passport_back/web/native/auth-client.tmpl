@@ -1,0 +1,291 @@
+{{define "locale-client"}}<script>
+(()=>{'use strict';
+const catalog={"en":{"brand":"ZENIT ID","language":"Language","skip":"Skip to content","sign_in":"Sign in","register":"Create account","recovery":"Recover access","handle":"Sign-in name","password":"Password","new_password":"New password","display_name":"Display name","country":"Country","contact_alias":"Contact alias","recovery_code":"Recovery code","optional":"Optional","handle_hint":"3–128 characters: letters, numbers, dots and common email symbols.","password_hint":"12–72 UTF-8 bytes. Use a unique password.","country_hint":"Two uppercase letters, for example GB.","recovery_hint":"Enter one of the 16-character recovery codes you saved. Using it changes your password and ends all existing sessions.","sign_in_title":"Sign in to ZENIT ID","sign_in_description":"Use your account name and password.","register_title":"Create account","register_description":"You can complete your identity after signing in.","recovery_title":"Get back to your identity.","recovery_description":"Use a saved recovery code to set a new password.","recovery_submit":"Change password","forgot":"Use a recovery code","back_login":"Back to sign in","no_account":"New to ZENIT?","has_account":"Already have an account?","create_note":"If you add a display name or country, it will appear in the public directory when you create the account.","auth_context":"YOUR DIGITAL IDENTITY","auth_statement":"A considered way\nto identify yourself.","auth_aside":"Keep your details together. Share only the fields you choose.","native_notice":"Your session is managed by ZENIT ID.","checking":"Checking your session…","retry":"Try again","loading":"Please wait…","registered":"Your account is ready. Sign in to continue.","recovered":"Your password has changed. Sign in with the new password.","invalid_handle":"Use 3–128 allowed characters for your sign-in name.","invalid_password":"Enter a password between 12 and 72 UTF-8 bytes.","password_required":"Enter your password.","invalid_country":"Choose a country from the list.","invalid_text":"Keep this field within 4,096 characters and remove unsupported characters.","invalid_code":"Enter your saved 16-character recovery code.","invalid_credentials":"The sign-in name or password is incorrect.","invalid_recovery_code":"This recovery code is invalid or has already been used.","conflict":"This sign-in name is already in use. Choose another name.","invalid_input":"Your choice could not be submitted. Start the connection again from the requesting service.","csrf_failed":"Your security check has expired. Submit the form again to refresh it.","origin_rejected":"This page is not available from this address. Open ZENIT ID at its configured address.","forbidden":"You do not have access to this action.","unavailable":"ZENIT ID is temporarily unavailable. Please try again.","rate_limited":"Too many requests. Wait a moment and try again.","request_id":"Request reference","javascript_required":"Enable JavaScript to sign in securely and continue.","connect_heading":"Review access","connect_intro":"ZENIT Health is requesting access to the following identity details.","scope_openid":"Your ZENIT identifier","scope_openid_help":"Recognizes your account when you sign in to ZENIT Health.","scope_profile":"Display name and contact alias","scope_profile_help":"Shares these details when they are present in your identity.","consent_note":"You can revoke this connection later in Connected services. This request is valid for five minutes.","allow":"Allow access","deny":"Decline","consent_scope":"Requested scope","consent_footer":"The result returns to the registered ZENIT Health address.","oauth_error_title":"This connection could not continue.","bad_request":"This connection request is incomplete or invalid. Start again from the requesting service.","missing_session":"Your session has ended. Start the connection again from the requesting service.","oauth_default":"The connection request could not be completed. Start again from the requesting service.","return_home":"Back to ZENIT ID","continue_workspace":"Continue to your workspace","handoff_title":"Opening your workspace","handoff_description":"Your workspace checks your session before showing identity details.","home_eyebrow":"YOUR DIGITAL IDENTITY","home_title":"ZENIT digital identity","home_description":"Keep your identity details up to date and share selected information using links you can revoke.","home_identity":"Your identity history","home_identity_body":"Update your details and compare saved versions.","home_sharing":"Share what you choose","home_sharing_body":"Choose what to disclose, to whom and for how long.","home_access":"Keep access in view","home_access_body":"Review sessions, recovery options and connected services.","home_footer":"Identity with clarity.","health_link":"Open ZENIT Health","health_url":"","card_label":"DIGITAL IDENTITY","card_control":"Defined by you.","required":"Required","field_error":"Please check this field.","leave_title":"Leave without saving?","leave_message":"Your entered details will be lost.","show_password":"Show password","hide_password":"Hide password","show_code":"Show recovery code","hide_code":"Hide recovery code","profile_details":"Profile details","optional_short":"Optional","profile_description":"Add a display name, country and contact alias. You can update them later.","requested_information":"Information requested","consent_details":"Connection details","consent_sending":"Sending your choice…","session_heading":"Your ZENIT ID","session_unavailable_title":"A connection is taking longer.","session_denied_title":"Access is unavailable.","sign_in_failed":"Sign-in could not be completed. Check your details and try again.","card_caption":"Identity, composed with intention.","home_disclosure":"Choose the details. Keep the context.","auth_footer":"Your identity. Your decisions.","form_summary":"Please review the highlighted fields.","password_visible":"Password is visible.","code_visible":"Recovery code is visible.","entry_label":"ACCOUNT ACCESS","continuation_title":"Continue a connection request","continuation_body":"ZENIT ID will check the request after sign-in.","continuation_health_title":"Connection request · ZENIT Health","continuation_health_body":"You will review access in ZENIT ID after signing in.","country_placeholder":"Select a country","handle_required":"Enter your sign-in name.","password_too_long":"Use no more than 72 UTF-8 bytes.","code_required":"Enter your recovery code.","home_example_history":"Example version history","home_example_sharing":"Example sharing link","home_example_current":"Version 2","home_example_previous":"Version 1","home_example_added":"Country added","home_example_empty":"Country not set","home_example_fields_label":"Fields","home_example_fields":"Display name and country","home_example_audience_label":"Audience","home_example_audience":"Anyone with the link","home_example_expiry_label":"Valid for","home_example_expiry":"24 hours"},"ru":{"brand":"ZENIT ID","language":"Язык","skip":"Перейти к содержимому","sign_in":"Войти","register":"Создать аккаунт","recovery":"Восстановить доступ","handle":"Имя для входа","password":"Пароль","new_password":"Новый пароль","display_name":"Отображаемое имя","country":"Страна","contact_alias":"Контактный псевдоним","recovery_code":"Код восстановления","optional":"Необязательно","handle_hint":"3–128 символов: латинские буквы, цифры, точки и обычные символы электронной почты.","password_hint":"12–72 байта UTF-8. Используйте уникальный пароль.","country_hint":"Две заглавные латинские буквы, например RU.","recovery_hint":"Введите один из сохранённых кодов из 16 символов. Он изменит пароль и завершит все существующие сеансы.","sign_in_title":"Вход в ZENIT ID","sign_in_description":"Введите имя аккаунта и пароль.","register_title":"Создать аккаунт","register_description":"Дополнить удостоверение можно после входа.","recovery_title":"Вернитесь к своему удостоверению.","recovery_description":"Используйте сохранённый код восстановления, чтобы задать новый пароль.","recovery_submit":"Изменить пароль","forgot":"Войти с кодом восстановления","back_login":"Вернуться ко входу","no_account":"Впервые в ZENIT?","has_account":"Уже есть аккаунт?","create_note":"Если вы укажете отображаемое имя или страну, эти сведения появятся в публичном каталоге при создании аккаунта.","auth_context":"ВАША ЦИФРОВАЯ ИДЕНТИЧНОСТЬ","auth_statement":"Продуманный способ\nпредставиться.","auth_aside":"Храните сведения вместе. Раскрывайте только выбранные поля.","native_notice":"Сеансом управляет ZENIT ID.","checking":"Проверяем сеанс…","retry":"Попробовать снова","loading":"Подождите…","registered":"Аккаунт создан. Войдите, чтобы продолжить.","recovered":"Пароль изменён. Войдите с новым паролем.","invalid_handle":"Используйте от 3 до 128 допустимых символов в имени для входа.","invalid_password":"Введите пароль длиной от 12 до 72 байт UTF-8.","password_required":"Введите пароль.","invalid_country":"Выберите страну из списка.","invalid_text":"Используйте не более 4096 символов и удалите недопустимые символы.","invalid_code":"Введите сохранённый код восстановления из 16 символов.","invalid_credentials":"Неверное имя для входа или пароль.","invalid_recovery_code":"Код восстановления недействителен или уже использован.","conflict":"Это имя для входа уже занято. Выберите другое.","invalid_input":"Не удалось отправить ваш выбор. Начните подключение снова из запрашивающего сервиса.","csrf_failed":"Срок проверки безопасности истёк. Отправьте форму ещё раз, чтобы обновить её.","origin_rejected":"Эта страница недоступна по данному адресу. Откройте ZENIT ID по настроенному адресу сервиса.","forbidden":"У вас нет доступа к этому действию.","unavailable":"ZENIT ID временно недоступен. Попробуйте ещё раз.","rate_limited":"Слишком много запросов. Подождите немного и попробуйте снова.","request_id":"Номер запроса","javascript_required":"Включите JavaScript, чтобы безопасно войти и продолжить.","connect_heading":"Проверьте доступ","connect_intro":"ZENIT Health запрашивает доступ к следующим данным удостоверения.","scope_openid":"Ваш идентификатор ZENIT","scope_openid_help":"Позволяет распознать ваш аккаунт при входе в ZENIT Health.","scope_profile":"Отображаемое имя и контактный псевдоним","scope_profile_help":"Эти данные передаются, если они заполнены в удостоверении.","consent_note":"Позже вы сможете отозвать доступ в разделе «Подключённые сервисы». Запрос действует пять минут.","allow":"Разрешить доступ","deny":"Отказать","consent_scope":"Запрашиваемые разрешения","consent_footer":"Результат будет передан на зарегистрированный адрес ZENIT Health.","oauth_error_title":"Не удалось продолжить подключение.","bad_request":"Запрос на подключение неполный или некорректный. Начните снова из запрашивающего сервиса.","missing_session":"Ваша сессия завершилась. Начните подключение снова из запрашивающего сервиса.","oauth_default":"Не удалось выполнить запрос на подключение. Начните заново из запрашивающего сервиса.","return_home":"Вернуться в ZENIT ID","continue_workspace":"Перейти в кабинет","handoff_title":"Открываем ваш кабинет","handoff_description":"Перед показом данных удостоверения кабинет проверит ваш сеанс.","home_eyebrow":"ВАША ЦИФРОВАЯ ИДЕНТИЧНОСТЬ","home_title":"Цифровое удостоверение ZENIT","home_description":"Храните сведения в удостоверении и делитесь нужными полями по ссылкам, которые можно отозвать.","home_identity":"История удостоверения","home_identity_body":"Обновляйте сведения и сравнивайте сохранённые версии.","home_sharing":"Делитесь тем, чем хотите","home_sharing_body":"Выбирайте, какие сведения, кому и на какой срок раскрывать.","home_access":"Доступ под контролем","home_access_body":"Проверяйте сеансы, способы восстановления и подключённые сервисы.","home_footer":"Ясность в каждой связи.","health_link":"Открыть ZENIT Health","health_url":"","card_label":"ЦИФРОВАЯ ИДЕНТИЧНОСТЬ","card_control":"Определяете вы.","required":"Обязательное поле","field_error":"Проверьте это поле.","leave_title":"Уйти без сохранения?","leave_message":"Введённые данные будут потеряны.","show_password":"Показать пароль","hide_password":"Скрыть пароль","show_code":"Показать код восстановления","hide_code":"Скрыть код восстановления","profile_details":"Данные профиля","optional_short":"Необязательно","profile_description":"Добавьте отображаемое имя, страну и контактный псевдоним. Их можно изменить позже.","requested_information":"Запрашиваемые данные","consent_details":"Сведения о подключении","consent_sending":"Передаём ваше решение…","session_heading":"Ваш ZENIT ID","session_unavailable_title":"Соединение занимает больше времени.","session_denied_title":"Нет доступа к этому действию.","sign_in_failed":"Не удалось войти. Проверьте данные и попробуйте ещё раз.","card_caption":"Идентичность, в которой всё на своём месте.","home_disclosure":"Выбирайте данные. Сохраняйте контекст.","auth_footer":"Ваше удостоверение. Ваши решения.","form_summary":"Проверьте выделенные поля.","password_visible":"Пароль виден.","code_visible":"Код восстановления виден.","entry_label":"ДОСТУП К АККАУНТУ","continuation_title":"Продолжение запроса на подключение","continuation_body":"ZENIT ID проверит запрос после входа.","continuation_health_title":"Запрос на подключение · ZENIT Health","continuation_health_body":"После входа вы сможете проверить доступ в ZENIT ID.","country_placeholder":"Выберите страну","handle_required":"Введите имя для входа.","password_too_long":"Пароль должен занимать не более 72 байт UTF-8.","code_required":"Введите код восстановления.","home_example_history":"Пример истории версий","home_example_sharing":"Пример доступа по ссылке","home_example_current":"Версия 2","home_example_previous":"Версия 1","home_example_added":"Страна добавлена","home_example_empty":"Страна не указана","home_example_fields_label":"Поля","home_example_fields":"Имя и страна","home_example_audience_label":"Кто увидит","home_example_audience":"Любой по ссылке","home_example_expiry_label":"Срок доступа","home_example_expiry":"24 часа"},"zh-CN":{"brand":"ZENIT ID","language":"语言","skip":"跳到主要内容","sign_in":"登录","register":"创建账户","recovery":"恢复访问","handle":"登录名","password":"密码","new_password":"新密码","display_name":"显示名称","country":"国家","contact_alias":"联系别名","recovery_code":"恢复码","optional":"可选","handle_hint":"3–128 个字符，可使用字母、数字、句点及常见电子邮箱符号。","password_hint":"12–72 个 UTF-8 字节。请使用独有的密码。","country_hint":"两个大写字母，例如 CN。","recovery_hint":"输入您保存的一个 16 位恢复码。使用后将更改密码并结束所有现有会话。","sign_in_title":"登录 ZENIT ID","sign_in_description":"请输入账户名和密码。","register_title":"创建账户","register_description":"登录后可以完善身份资料。","recovery_title":"重新访问您的身份。","recovery_description":"使用已保存的恢复码设置新密码。","recovery_submit":"更改密码","forgot":"使用恢复码","back_login":"返回登录","no_account":"初次使用 ZENIT？","has_account":"已有账户？","create_note":"如果填写显示名称或国家，创建账户后，这些信息会显示在公开目录中。","auth_context":"您的数字身份","auth_statement":"更从容地\n介绍自己。","auth_aside":"集中管理资料。仅披露您选择的字段。","native_notice":"您的会话由 ZENIT ID 管理。","checking":"正在检查会话…","retry":"重试","loading":"请稍候…","registered":"账户已创建。请登录以继续。","recovered":"密码已更改。请使用新密码登录。","invalid_handle":"登录名须包含 3–128 个允许的字符。","invalid_password":"请输入长度为 12–72 个 UTF-8 字节的密码。","password_required":"请输入密码。","invalid_country":"请从列表中选择国家。","invalid_text":"请勿超过 4096 个字符，并删除不支持的字符。","invalid_code":"请输入已保存的 16 位恢复码。","invalid_credentials":"登录名或密码不正确。","invalid_recovery_code":"恢复码无效或已使用。","conflict":"该登录名已被使用。请选择其他名称。","invalid_input":"无法提交您的选择。请从发起请求的服务重新开始连接。","csrf_failed":"安全检查已过期。请重新提交表单以刷新检查。","origin_rejected":"无法通过此地址访问页面。请通过 ZENIT ID 配置的地址打开服务。","forbidden":"您无权执行此操作。","unavailable":"ZENIT ID 暂时不可用。请重试。","rate_limited":"请求过多。请稍候再试。","request_id":"请求编号","javascript_required":"请启用 JavaScript，以安全登录并继续。","connect_heading":"确认访问权限","connect_intro":"ZENIT Health 请求访问以下身份信息。","scope_openid":"您的 ZENIT 标识符","scope_openid_help":"在登录 ZENIT Health 时识别您的账户。","scope_profile":"显示名称和联系别名","scope_profile_help":"当您的身份中已填写这些信息时，将共享这些信息。","consent_note":"您可以稍后在“已连接的服务”中撤销连接。此请求的有效期为五分钟。","allow":"允许访问","deny":"拒绝","consent_scope":"请求的权限","consent_footer":"结果将返回已注册的 ZENIT Health 地址。","oauth_error_title":"无法继续此连接。","bad_request":"此连接请求不完整或无效。请从发起请求的服务重新开始。","missing_session":"您的会话已结束。请从发起请求的服务重新开始连接。","oauth_default":"无法完成连接请求。请从请求服务重新开始。","return_home":"返回 ZENIT ID","continue_workspace":"前往工作区","handoff_title":"正在打开您的工作区","handoff_description":"工作区会先检查您的会话，然后显示身份信息。","home_eyebrow":"您的数字身份","home_title":"ZENIT 数字身份证明","home_description":"更新身份证明中的资料，通过可撤销的链接共享您选定的信息。","home_identity":"身份历史","home_identity_body":"更新资料，比较已保存的版本。","home_sharing":"自主选择共享内容","home_sharing_body":"选择披露内容、接收人和有效期。","home_access":"访问权限，尽在掌握","home_access_body":"查看会话、恢复选项和已连接的服务。","home_footer":"让身份清晰可见。","health_link":"打开 ZENIT Health","health_url":"","card_label":"数字身份","card_control":"由您定义。","required":"必填","field_error":"请检查此字段。","leave_title":"放弃未保存的内容？","leave_message":"您输入的信息将丢失。","show_password":"显示密码","hide_password":"隐藏密码","show_code":"显示恢复代码","hide_code":"隐藏恢复代码","profile_details":"个人资料","optional_short":"可选","profile_description":"添加显示名称、国家和联系别名。您可以稍后更新。","requested_information":"请求的信息","consent_details":"连接详情","consent_sending":"正在提交您的选择…","session_heading":"您的 ZENIT ID","session_unavailable_title":"连接需要更多时间。","session_denied_title":"无法访问。","sign_in_failed":"无法完成登录。请检查信息后重试。","card_caption":"每一层身份，都由您选择。","home_disclosure":"选择信息，保留上下文。","auth_footer":"您的身份。您的选择。","form_summary":"请检查突出显示的字段。","password_visible":"密码已显示。","code_visible":"恢复码已显示。","entry_label":"账户访问","continuation_title":"继续连接请求","continuation_body":"登录后，ZENIT ID 将检查该请求。","continuation_health_title":"连接请求 · ZENIT Health","continuation_health_body":"登录后，您将在 ZENIT ID 中查看访问请求。","country_placeholder":"选择国家","handle_required":"请输入登录名。","password_too_long":"密码最多可占用 72 个 UTF-8 字节。","code_required":"请输入恢复代码。","home_example_history":"版本历史示例","home_example_sharing":"共享链接示例","home_example_current":"版本 2","home_example_previous":"版本 1","home_example_added":"已添加国家","home_example_empty":"未填写国家","home_example_fields_label":"字段","home_example_fields":"显示名称和国家","home_example_audience_label":"查看对象","home_example_audience":"获得链接的任何人","home_example_expiry_label":"有效期","home_example_expiry":"24 小时"}};
+const supported=['en','ru','zh-CN'];
+let locale=supported.includes(document.documentElement.lang)?document.documentElement.lang:'en';
+try{const saved=localStorage.getItem('zenit.locale');if(supported.includes(saved))locale=saved;}catch{}
+function text(key){return catalog[locale][key]??catalog.en[key]??'';}
+function apply(next){locale=supported.includes(next)?next:'en';document.documentElement.lang=locale;
+ document.querySelectorAll('[data-i18n]').forEach(node=>{node.textContent=text(node.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-aria]').forEach(node=>{node.setAttribute('aria-label',text(node.dataset.i18nAria));});
+ document.querySelectorAll('[data-locale]').forEach(node=>{node.value=locale;});
+ const heading=[...document.querySelectorAll('h1')].find(node=>!node.closest('[hidden]'));if(heading)document.title=heading.textContent.replace(/\s+/g,' ').trim()+' · ZENIT ID';
+ try{localStorage.setItem('zenit.locale',locale);}catch{}
+ document.dispatchEvent(new CustomEvent('zenit:locale'));
+}
+window.zenitNative={text,apply,get locale(){return locale;}};
+document.querySelectorAll('[data-locale]').forEach(node=>node.addEventListener('change',()=>apply(node.value)));apply(locale);
+// Decorative home artwork has a graceful absence if its explicit local mount is missing.
+for(const art of document.querySelectorAll('[data-home-art]')){
+ const hide=()=>{const frame=art.closest('.hero-art');if(frame){frame.hidden=true;frame.parentElement.classList.add('art-unavailable');}};
+ art.addEventListener('error',hide,{once:true});if(art.complete&&art.naturalWidth===0)hide();
+}
+})();
+</script>{{end}}
+{{define "auth-client"}}{{template "locale-client" .}}<script>
+(()=>{'use strict';
+const text=(key)=>window.zenitNative.text(key);
+const authReady=document.getElementById('auth-ready');
+const sessionState=document.getElementById('session-state');
+const initialParams=new URLSearchParams(location.search);
+const countryCodes=["AD","AE","AF","AG","AI","AL","AM","AO","AQ","AR","AS","AT","AU","AW","AX","AZ","BA","BB","BD","BE","BF","BG","BH","BI","BJ","BL","BM","BN","BO","BQ","BR","BS","BT","BV","BW","BY","BZ","CA","CC","CD","CF","CG","CH","CI","CK","CL","CM","CN","CO","CR","CU","CV","CW","CX","CY","CZ","DE","DJ","DK","DM","DO","DZ","EC","EE","EG","EH","ER","ES","ET","FI","FJ","FK","FM","FO","FR","GA","GB","GD","GE","GF","GG","GH","GI","GL","GM","GN","GP","GQ","GR","GS","GT","GU","GW","GY","HK","HM","HN","HR","HT","HU","ID","IE","IL","IM","IN","IO","IQ","IR","IS","IT","JE","JM","JO","JP","KE","KG","KH","KI","KM","KN","KP","KR","KW","KY","KZ","LA","LB","LC","LI","LK","LR","LS","LT","LU","LV","LY","MA","MC","MD","ME","MF","MG","MH","MK","ML","MM","MN","MO","MP","MQ","MR","MS","MT","MU","MV","MW","MX","MY","MZ","NA","NC","NE","NF","NG","NI","NL","NO","NP","NR","NU","NZ","OM","PA","PE","PF","PG","PH","PK","PL","PM","PN","PR","PS","PT","PW","PY","QA","RE","RO","RS","RU","RW","SA","SB","SC","SD","SE","SG","SH","SI","SJ","SK","SL","SM","SN","SO","SR","SS","ST","SV","SX","SY","SZ","TC","TD","TF","TG","TH","TJ","TK","TL","TM","TN","TO","TR","TT","TV","TW","TZ","UA","UG","UM","US","UY","UZ","VA","VC","VE","VG","VI","VN","VU","WF","WS","YE","YT","ZA","ZM","ZW"];
+const artTemplate=document.querySelector('[data-auth-art-template]');
+const desktop=window.matchMedia?.('(min-width: 851px)');
+function updateAuthArtwork(){
+ if(!artTemplate)return;
+ const existing=document.querySelector('[data-auth-art]');
+ if(!desktop?.matches||document.body.dataset.authMode==='recovery'){existing?.remove();return;}
+ if(existing)return;
+ const art=artTemplate.content.firstElementChild.cloneNode(true);
+ const image=art.querySelector('img');
+ image.addEventListener('load',()=>{art.dataset.loaded='true';});
+ image.addEventListener('error',()=>{delete art.dataset.loaded;});
+ artTemplate.after(art);
+ if(image.complete&&image.naturalWidth)art.dataset.loaded='true';
+}
+desktop?.addEventListener?.('change',updateAuthArtwork);
+let dirty=false,pending=false,pageHidden=false,sessionController,mutationController,mutationEpoch=0,sessionChannel;
+function safeNext(raw){if(typeof raw!=='string'||!raw.startsWith('/oauth/authorize?')||raw.length>8192||raw.length===17||/[\u0000-\u0020\u007f\\#]/.test(raw)||/%(?:0[0-9a-f]|1[0-9a-f]|7f)/i.test(raw))return '';try{decodeURIComponent(raw);const parsed=new URL(raw,location.origin);return parsed.origin===location.origin&&parsed.pathname==='/oauth/authorize'&&parsed.search&&!parsed.hash?raw:'';}catch{return '';}}
+const next=safeNext(document.body.dataset.next)||safeNext(initialParams.get('next'));
+// This labels the named client only. OAuth validity and the callback remain server-owned.
+// Never use a parsed or serialized query as the navigation target.
+function namesHealthClient(value){
+ if(!value)return false;const query=new URLSearchParams(value.slice('/oauth/authorize?'.length)),seen=new Set();
+ for(const key of query.keys()){if(seen.has(key))return false;seen.add(key);}
+ return query.get('client_id')==='zenit-health';
+}
+const healthContinuation=namesHealthClient(next);
+document.body.dataset.authContinuation=next?(healthContinuation?'health':'connection'):'standalone';
+function authPath(page){return (page==='register'?'/register':'/login')+(next?'?next='+encodeURIComponent(next):'');}
+function go(path){dirty=false;location.replace(path);}
+function openSessionChannel(){
+ if(sessionChannel||typeof window.BroadcastChannel!=='function')return;
+ try{
+  sessionChannel=new window.BroadcastChannel('zenit.session');
+  sessionChannel.onmessage=event=>{if(event.data==='changed')revalidateSession(true);};
+ }catch{}
+}
+function publishSessionChange(){
+ try{sessionChannel?.postMessage('changed');}catch{}
+}
+for(const link of document.querySelectorAll('[data-auth-link]'))link.href=authPath(link.dataset.authLink);
+for(const note of document.querySelectorAll('[data-continuation]')){
+ note.hidden=!next;
+ const title=note.querySelector('[data-continuation-title]'),description=note.querySelector('[data-continuation-description]');
+ title.dataset.i18n=healthContinuation?'continuation_health_title':'continuation_title';title.textContent=text(title.dataset.i18n);
+ description.dataset.i18n=healthContinuation?'continuation_health_body':'continuation_body';description.textContent=text(description.dataset.i18n);
+}
+function clearErrors(form){
+ form.querySelectorAll('[aria-invalid]').forEach(node=>node.removeAttribute('aria-invalid'));
+ form.querySelectorAll('.field-error').forEach(node=>{node.textContent='';delete node.dataset.i18n;});
+ const error=form.querySelector('[data-form-error]');error.hidden=true;error.replaceChildren();
+}
+function fieldError(form,name,key){
+ const input=form.elements.namedItem(name);input.setAttribute('aria-invalid','true');
+ const details=input.closest('details');if(details)details.open=true;
+ const error=input.closest('.field').querySelector('.field-error');error.dataset.i18n=key;error.textContent=text(key);
+}
+function validate(form,values,kind){
+ let valid=true;const fail=(name,key)=>{valid=false;fieldError(form,name,key);};
+ const byteLength=(value)=>new TextEncoder().encode(value).length;
+ if(kind!=='recovery'){
+  if(!values.handle)fail('handle','handle_required');
+  else if(!/^[a-z0-9][a-z0-9_.@+-]{2,127}$/.test(values.handle))fail('handle','invalid_handle');
+ }
+ const passwordName=kind==='recovery'?'new_password':'password';const bytes=byteLength(values[passwordName]);
+ if(!bytes)fail(passwordName,'password_required');
+ else if(bytes>72||bytes<(kind==='sign-in'?1:12))fail(passwordName,kind==='sign-in'?'password_too_long':'invalid_password');
+ if(kind==='register'){
+  if(values.country&&!countryCodes.includes(values.country))fail('country','invalid_country');
+  for(const key of ['display_name','contact_alias'])if([...values[key]].length>4096||values[key].includes('\0'))fail(key,'invalid_text');
+ }
+ if(kind==='recovery'){
+  if(!values.recovery_code)fail('recovery_code','code_required');
+  else if(byteLength(values.recovery_code)!==16)fail('recovery_code','invalid_code');
+ }
+ if(!valid)form.querySelector('[aria-invalid=true]').focus();return valid;
+}
+function errorKey(status,code){
+ const codes=['invalid_credentials','invalid_recovery_code','csrf_failed','origin_rejected'];
+ if(codes.includes(code))return code;
+ return status===401?'sign_in_failed':status===409?'conflict':status===422?'invalid_input':status===429?'rate_limited':status===403?'forbidden':'unavailable';
+}
+function displayError(container,key,requestID){
+ container.replaceChildren();
+ if(container===sessionState){const heading=document.createElement('h1');heading.dataset.i18n=key==='forbidden'?'session_denied_title':'session_unavailable_title';heading.textContent=text(heading.dataset.i18n);container.append(heading);}
+ const message=document.createElement('span');message.dataset.i18n=key;message.textContent=text(key);container.append(message);
+ if(requestID&&/^[A-Za-z0-9._:-]{1,128}$/.test(requestID)){
+  const detail=document.createElement('p');detail.className='fine technical';
+  const label=document.createElement('span');label.dataset.i18n='request_id';label.textContent=text('request_id');
+  detail.append(label,document.createTextNode(': '+requestID));container.append(detail);
+ }
+ container.hidden=false;container.tabIndex=-1;container.focus();
+}
+async function readError(response){
+ let code='',requestID;
+ try{const body=await response.json();if(typeof body?.error?.code==='string'&&/^[a-z0-9_]{1,80}$/.test(body.error.code))code=body.error.code;if(typeof body?.error?.request_id==='string'&&/^[A-Za-z0-9_-]{1,80}$/.test(body.error.request_id))requestID=body.error.request_id;}catch{}
+ return {status:response.status,code,requestID};
+}
+async function send(path,body,expectedStatus=200,signal){
+ const cancellation=signal?{signal}:{};
+ const bootstrap=await fetch('/api/csrf',{credentials:'same-origin',cache:'no-store',redirect:'error',headers:{Accept:'application/json'},...cancellation});
+ if(!bootstrap.ok)throw await readError(bootstrap);
+ let csrf;try{csrf=await bootstrap.json();}catch{throw {status:503};}
+ if(typeof csrf?.csrf_token!=='string'||!csrf.csrf_token)throw {status:503};
+ signal?.throwIfAborted();
+ const response=await fetch(path,{method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',headers:{Accept:'application/json','Content-Type':'application/json','X-CSRF-Token':csrf.csrf_token},body:JSON.stringify(body),...cancellation});
+ if(!response.ok)throw await readError(response);
+ if(response.status!==expectedStatus)throw {status:502};
+ let result;try{result=await response.json();}catch{throw {status:503};}
+ signal?.throwIfAborted();return result;
+}
+function setMode(mode,focus){
+ if(pending)return;
+ const signIn=document.getElementById('sign-in-panel'),recovery=document.getElementById('recovery-panel');
+ const isRecovery=mode==='recovery'&&Boolean(recovery);
+ document.body.dataset.authMode=isRecovery?'recovery':document.body.dataset.page;
+ updateAuthArtwork();
+ if(!signIn||!recovery)return;
+ signIn.hidden=isRecovery;recovery.hidden=!isRecovery;
+ const params=new URLSearchParams(location.search);if(isRecovery)params.set('mode','recovery');else params.delete('mode');
+ const query=params.toString();history.replaceState(null,'',location.pathname+(query?'?'+query:''));
+ window.zenitNative.apply(window.zenitNative.locale);
+ if(focus)(isRecovery?recovery:signIn).querySelector('input').focus();
+}
+function updateSecretToggle(button,revealed){
+ button.setAttribute('aria-pressed',String(revealed));
+ const label=button.dataset[revealed?'hideKey':'showKey'];button.dataset.i18nAria=label;button.setAttribute('aria-label',text(label));
+ button.querySelector('[data-eye-open]').hidden=revealed;button.querySelector('[data-eye-closed]').hidden=!revealed;
+}
+function hideSecrets(clear){
+ document.querySelectorAll('[data-secret]').forEach(input=>{input.type='password';if(clear){input.value='';input.defaultValue='';}});
+ document.querySelectorAll('[data-secret-toggle]').forEach(button=>updateSecretToggle(button,false));
+}
+for(const button of document.querySelectorAll('[data-secret-toggle]'))button.addEventListener('click',()=>{
+ const input=document.getElementById(button.getAttribute('aria-controls'));const revealed=input.type==='password';
+ input.type=revealed?'text':'password';updateSecretToggle(button,revealed);input.focus();
+});
+for(const button of document.querySelectorAll('[data-mode]'))button.addEventListener('click',()=>{hideSecrets(false);setMode(button.dataset.mode,true);});
+const country=document.getElementById('register-country');
+if(country){
+ const placeholder=country.options[0];
+ function localizeCountries(){
+  const selected=country.value,locale=window.zenitNative.locale;
+  const names=typeof Intl.DisplayNames==='function'?new Intl.DisplayNames(locale,{type:'region',fallback:'none'}):undefined;
+  const sort=new Intl.Collator(locale);
+  const options=countryCodes.map(code=>new Option(names?.of(code)??code,code));
+  options.sort((a,b)=>sort.compare(a.text,b.text));
+  country.replaceChildren(placeholder,...options);country.value=selected;
+ }
+ const form=country.form,details=country.closest('details');
+ const summary=details.querySelector('[data-profile-summary]'),notice=form.querySelector('[data-directory-note]');
+ const displayName=form.elements.namedItem('display_name');
+ function updateDirectoryNotice(){
+  const visible=Boolean(details.open||displayName.value||country.value);
+  notice.hidden=!visible;
+  if(visible)summary.setAttribute('aria-describedby',notice.id);else summary.removeAttribute('aria-describedby');
+ }
+ document.addEventListener('zenit:locale',localizeCountries);
+ details.addEventListener('toggle',updateDirectoryNotice);
+ form.addEventListener('input',updateDirectoryNotice);
+ form.addEventListener('change',updateDirectoryNotice);
+ form.addEventListener('reset',()=>queueMicrotask(updateDirectoryNotice));
+ localizeCountries();
+}
+setMode(initialParams.get('mode'),false);
+function setBusy(form,busy){
+ if(busy)form.setAttribute('aria-busy','true');else form.removeAttribute('aria-busy');
+ form.querySelectorAll('button,input,select').forEach(control=>{control.disabled=busy;});
+ const submit=form.querySelector('[type=submit]');
+ if(busy){submit.dataset.restingLabel=submit.dataset.i18n;submit.dataset.i18n='loading';}
+ else if(submit.dataset.restingLabel){submit.dataset.i18n=submit.dataset.restingLabel;delete submit.dataset.restingLabel;}
+ submit.textContent=text(submit.dataset.i18n);
+}
+function discardAttempt(){
+ mutationEpoch++;mutationController?.abort();mutationController=undefined;pending=false;hideSecrets(true);
+ document.querySelectorAll('[data-auth-kind]').forEach(form=>setBusy(form,false));
+}
+function revalidateSession(sessionChanged=false){
+ if(pageHidden||(sessionController&&!sessionChanged))return;
+ discardAttempt();
+ if(sessionChanged){
+  document.querySelectorAll('[data-auth-kind]').forEach(form=>{form.reset();clearErrors(form);});
+  dirty=false;
+ }
+ void checkSession();
+}
+for(const form of document.querySelectorAll('[data-auth-kind]')){
+ form.addEventListener('input',()=>{dirty=true;});
+ form.addEventListener('submit',async(event)=>{
+  event.preventDefault();if(pending||pageHidden||authReady.hidden)return;clearErrors(form);
+  const kind=form.dataset.authKind,values=Object.fromEntries(new FormData(form));
+  if(kind==='recovery')values.recovery_code=values.recovery_code.trim();
+  else values.handle=values.handle.trim().toLowerCase();
+  if(!validate(form,values,kind))return;
+  const operation=++mutationEpoch;mutationController=new AbortController();pending=true;setBusy(form,true);
+  try{
+   const result=await send(form.getAttribute('action'),values,kind==='register'?201:200,mutationController.signal);
+   if(operation!==mutationEpoch)return;
+   if(kind==='sign-in'){
+    if(typeof result?.sub!=='string'||!result.sub)throw {status:503};hideSecrets(true);publishSessionChange();go(next||'/app/overview');
+   }else if(kind==='register'){
+    if(typeof result?.sub!=='string'||!result.sub||typeof result?.handle!=='string'||!result.handle)throw {status:503};
+    form.reset();hideSecrets(true);dirty=false;form.hidden=true;
+    const links=form.parentElement.querySelector('.mode-links');if(links)links.hidden=true;
+    const complete=document.createElement('div');complete.id='registration-complete';complete.className='notice success';
+    const notice=document.createElement('p');notice.setAttribute('role','status');notice.dataset.i18n='registered';notice.textContent=text('registered');
+    const link=document.createElement('a');link.className='button';link.href=authPath('sign-in');link.dataset.i18n='sign_in';link.textContent=text('sign_in');
+    complete.append(notice,link);form.before(complete);link.focus();
+   }else{
+    if(result?.ok!==true)throw {status:503};form.reset();hideSecrets(true);publishSessionChange();dirty=false;pending=false;setMode('sign-in',true);
+    const notice=document.getElementById('auth-success');notice.dataset.i18n='recovered';notice.textContent=text('recovered');notice.hidden=false;
+   }
+  }catch(error){if(operation!==mutationEpoch||error?.name==='AbortError')return;hideSecrets(true);displayError(form.querySelector('[data-form-error]'),errorKey(error?.status,error?.code),error?.requestID);}
+  finally{if(operation===mutationEpoch){pending=false;mutationController=undefined;setBusy(form,false);}}
+ });
+}
+async function checkSession(){
+ sessionController?.abort();const controller=new AbortController();sessionController=controller;
+ authReady.hidden=true;sessionState.hidden=false;sessionState.className='session-stage';sessionState.replaceChildren();
+ const intro=document.createElement('div');intro.className='intro';const heading=document.createElement('h1');heading.dataset.i18n='session_heading';heading.textContent=text('session_heading');
+ const label=document.createElement('p');label.dataset.i18n='checking';label.textContent=text('checking');intro.append(heading,label);
+ const skeleton=document.createElement('div');skeleton.className='session-skeleton';skeleton.setAttribute('aria-hidden','true');for(let i=0;i<3;i++)skeleton.append(document.createElement('span'));sessionState.append(intro,skeleton);
+ try{
+  const response=await fetch('/api/me/card',{credentials:'same-origin',cache:'no-store',redirect:'error',headers:{Accept:'application/json'},signal:controller.signal});
+  if(response.ok){let card;try{card=await response.json();}catch{throw {status:502};}if(typeof card?.sub!=='string'||!card.sub||!Number.isInteger(card?.version_no)||card.version_no<1)throw {status:502};if(controller.signal.aborted)return;go(next||'/app/overview');return;}
+  if(controller.signal.aborted)return;
+  if(response.status===401){sessionState.hidden=true;authReady.hidden=false;window.zenitNative.apply(window.zenitNative.locale);return;}
+  throw await readError(response);
+ }catch(error){
+  if(error?.name==='AbortError'||controller.signal.aborted)return;
+  sessionState.className='session-stage error';displayError(sessionState,errorKey(error?.status,error?.code),error?.requestID);
+  const retry=document.createElement('button');retry.type='button';retry.className='button secondary';retry.dataset.i18n='retry';retry.textContent=text('retry');retry.addEventListener('click',checkSession);sessionState.append(retry);
+ }finally{
+  if(sessionController===controller)sessionController=undefined;
+ }
+}
+window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue='';}});
+window.addEventListener('pagehide',()=>{
+ pageHidden=true;discardAttempt();sessionController?.abort();sessionController=undefined;authReady.hidden=true;
+ sessionChannel?.close();sessionChannel=undefined;
+});
+window.addEventListener('pageshow',event=>{if(event.persisted){pageHidden=false;openSessionChannel();revalidateSession(true);}});
+const onReturn=()=>{if(document.visibilityState!=='hidden')revalidateSession();};
+window.addEventListener('focus',onReturn);
+document.addEventListener('visibilitychange',onReturn);
+openSessionChannel();
+checkSession();
+})();
+</script>{{end}}
+{{define "consent-client"}}<script>
+(()=>{'use strict';
+const form=document.getElementById('consent-form');const progress=document.getElementById('consent-progress');let submitted=false;
+form.addEventListener('submit',event=>{
+ if(submitted){event.preventDefault();return;}
+ submitted=true;form.setAttribute('aria-busy','true');if(progress)progress.hidden=false;
+ // Keep the clicked native submit button successful: disabled would drop its decision field.
+ form.querySelectorAll('button').forEach(button=>button.setAttribute('aria-disabled','true'));
+});
+window.addEventListener('pageshow',event=>{if(event.persisted){submitted=false;form.removeAttribute('aria-busy');form.querySelectorAll('button').forEach(button=>button.removeAttribute('aria-disabled'));if(progress)progress.hidden=true;location.reload();}});
+})();
+</script>{{end}}

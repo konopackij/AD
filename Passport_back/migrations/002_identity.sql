@@ -1,0 +1,10 @@
+CREATE TABLE id_cards(account_id text PRIMARY KEY REFERENCES accounts(id) ON DELETE CASCADE,sub text NOT NULL UNIQUE,current_version integer NOT NULL DEFAULT 1);
+CREATE TABLE id_card_versions(version_id text PRIMARY KEY,account_id text NOT NULL REFERENCES id_cards(account_id) ON DELETE CASCADE,version_no integer NOT NULL,display_name text NOT NULL DEFAULT '',country char(2),date_of_birth_year integer,contact_alias text NOT NULL DEFAULT '',address_line1 text NOT NULL DEFAULT '',address_line2 text NOT NULL DEFAULT '',private_note text NOT NULL DEFAULT '',created_at timestamptz NOT NULL DEFAULT now(),UNIQUE(account_id,version_no));
+ALTER TABLE id_cards ADD CONSTRAINT id_cards_current_version_fk FOREIGN KEY(account_id,current_version) REFERENCES id_card_versions(account_id,version_no) DEFERRABLE INITIALLY DEFERRED;
+CREATE TABLE id_directory(sub text PRIMARY KEY,account_id text NOT NULL UNIQUE REFERENCES id_cards(account_id) ON DELETE CASCADE,display_name text NOT NULL,country char(2),updated_at timestamptz NOT NULL DEFAULT now());
+CREATE INDEX id_card_versions_owner_history ON id_card_versions(account_id,version_no DESC);
+CREATE INDEX id_directory_country_name ON id_directory(country,lower(display_name));
+GRANT SELECT,INSERT,UPDATE,DELETE ON id_cards,id_card_versions TO zenit_id_identity;
+GRANT SELECT,INSERT,UPDATE,DELETE ON id_directory TO zenit_id_identity;
+GRANT SELECT ON id_directory TO zenit_id_directory_ro;
+REVOKE ALL ON id_cards,id_card_versions FROM zenit_id_directory_ro;

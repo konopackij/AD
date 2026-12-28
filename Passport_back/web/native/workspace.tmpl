@@ -1,0 +1,6 @@
+{{define "workspace-handoff"}}{{template "head" .}}<body data-page="{{.Page}}">{{template "header" .}}<main class="handoff" id="content"><div class="progress" aria-hidden="true"></div><h1 data-i18n="handoff_title">{{index .Copy "handoff_title"}}</h1><p data-i18n="handoff_description">{{index .Copy "handoff_description"}}</p><div><a class="button" id="workspace-link" href="{{if eq .Page "card"}}/app/identity{{else if eq .Page "directory"}}/app/trust/directory{{else if eq .Page "requests"}}/app/trust/requests{{else if eq .Page "certificates"}}/app/certificates{{else}}/app/overview{{end}}" data-i18n="continue_workspace">{{index .Copy "continue_workspace"}}</a></div></main>{{template "footer" .}}{{template "locale-client" .}}{{template "workspace-client" .}}</body></html>{{end}}
+{{define "account"}}{{template "workspace-handoff" .}}{{end}}
+{{define "card"}}{{template "workspace-handoff" .}}{{end}}
+{{define "directory"}}{{template "workspace-handoff" .}}{{end}}
+{{define "requests"}}{{template "workspace-handoff" .}}{{end}}
+{{define "certificates"}}{{template "workspace-handoff" .}}{{end}}

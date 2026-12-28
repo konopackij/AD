@@ -1,0 +1,12 @@
+CREATE TABLE accounts(id text PRIMARY KEY,email text NOT NULL UNIQUE,password_hash text NOT NULL,display_name text NOT NULL DEFAULT '',created_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE identities(account_id text PRIMARY KEY REFERENCES accounts(id),sub text NOT NULL UNIQUE);
+CREATE TABLE sessions(token_hash text PRIMARY KEY,account_id text NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,expires_at timestamptz NOT NULL,created_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE recovery_codes(id bigserial PRIMARY KEY,account_id text NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,code_hash text NOT NULL,consumed_at timestamptz,created_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE card_versions(id bigserial PRIMARY KEY,account_id text NOT NULL REFERENCES accounts(id),version integer NOT NULL,payload jsonb NOT NULL,created_at timestamptz NOT NULL DEFAULT now(),UNIQUE(account_id,version));
+CREATE TABLE verification_requests(id text PRIMARY KEY,owner_id text NOT NULL REFERENCES accounts(id),request_ref text NOT NULL UNIQUE,private_context jsonb NOT NULL DEFAULT '{}',status text NOT NULL,created_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE audit_events(id bigserial PRIMARY KEY,actor_id text,action text NOT NULL,created_at timestamptz NOT NULL DEFAULT now());
+GRANT SELECT,INSERT,UPDATE,DELETE ON accounts,identities,sessions,recovery_codes,card_versions,verification_requests,audit_events TO zenit_id_auth;
+GRANT SELECT,INSERT,UPDATE,DELETE ON accounts,identities,card_versions,verification_requests,audit_events TO zenit_id_identity;
+GRANT SELECT ON accounts,card_versions TO zenit_id_directory_ro;
+REVOKE ALL ON sessions,recovery_codes,audit_events FROM zenit_id_directory_ro;
+GRANT USAGE,SELECT ON ALL SEQUENCES IN SCHEMA public TO zenit_id_auth,zenit_id_identity;
