@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кабинет · ZENIT Health</title><link rel="stylesheet" href="/assets/health.css">
+<main><h1>Health account</h1>
+<section id="account-identity" aria-labelledby="account-identity-heading" hidden>
+<h2 id="account-identity-heading">Личные данные</h2>
+<dl><dt>Имя в профиле</dt><dd><bdi data-profile-name></bdi></dd></dl>
+<details hidden><summary>Изменить имя</summary>
+<form>
+<label>Имя в профиле <input name="display_name" autocomplete="nickname" required></label>
+<button type="submit">Сохранить</button><button type="button">Отмена</button>
+<p role="alert"></p>
+</form></details>
+<p role="status"></p>
+</section>
+<section id="account-login" aria-labelledby="account-login-heading" hidden>
+<h2 id="account-login-heading">Данные для входа</h2>
+<dl><dt>Логин Health</dt><dd><bdi></bdi></dd></dl>
+</section>
+<p><a href="/doctors">Поиск врачей</a></p>
+<nav id="account-links" aria-label="Данные кабинета"></nav><output id="account-result" aria-live="polite"></output>
+<div id="account-forms"></div></main><script src="/assets/uuid.js" defer></script><script src="/assets/health.js" defer></script>
+<script src="/assets/workspace.js" defer></script></html>

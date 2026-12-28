@@ -1,0 +1,8 @@
+body { font: 1rem system-ui, sans-serif; background: #f1f6f8; color: #153042; }
+main { max-width: 58rem; margin: 2rem auto; padding: 1rem; }
+form, output { display: block; background: white; border: 1px solid #cadbe2; padding: 1rem; margin-block: .8rem; }
+label { display: inline-flex; flex-direction: column; margin: .4rem; gap: .2rem; }
+input, textarea, button { font: inherit; padding: .45rem; }
+button { cursor: pointer; margin: .25rem; }
+output { white-space: pre-wrap; overflow-wrap: anywhere; }
+#account-identity dd { overflow-wrap: anywhere; }

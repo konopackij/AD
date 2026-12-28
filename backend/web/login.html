@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Вход · ZENIT Health</title><link rel="stylesheet" href="/assets/health.css">
+<main><h1>ZENIT Health</h1>
+<section aria-labelledby="local-heading"><h2 id="local-heading">Локальный аккаунт Health</h2>
+<p>Работает независимо от ZENIT ID. Используйте отдельный логин и пароль.</p>
+<form id="local-auth-form" autocomplete="on">
+<fieldset><legend>Данные для входа</legend>
+<label for="login-id">Логин Health</label><input id="login-id" name="login_id" autocomplete="username" minlength="3" maxlength="64" required pattern="[A-Za-z0-9][A-Za-z0-9._\-]{2,63}">
+<label for="local-password">Пароль</label><input id="local-password" name="password" type="password" autocomplete="current-password" minlength="12" maxlength="128" required>
+</fieldset>
+<fieldset><legend>Личные данные при регистрации</legend>
+<label for="local-display-name">Имя в профиле (необязательно)</label><input id="local-display-name" name="display_name" autocomplete="nickname" aria-describedby="local-display-name-hint">
+<p id="local-display-name-hint">Укажите, как к вам обращаться, например имя и фамилию.</p>
+</fieldset>
+<button type="button" data-action="login">Войти локально</button><button type="button" data-action="register">Создать аккаунт</button>
+</form><output id="local-auth-result" aria-live="polite"></output></section>
+<p><a href="/auth/start">Войти через ZENIT ID</a></p></main>
+<script src="/assets/uuid.js" defer></script><script src="/assets/local-auth.js" defer></script></html>
